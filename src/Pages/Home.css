@@ -1,0 +1,435 @@
+/* ===============================
+   ✅ Base Styles (Desktop)
+=============================== */
+.home-content {
+  /* padding: 20px; */
+background-color: #d4d687;
+  text-align: center;
+  height: 500px;
+}
+
+/* ✅ Home section image fix */
+.home-content img {
+ 
+  height: 500px;
+ 
+}
+
+/* ✅ Optional: adjust text spacing */
+.home-content h1 {
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.section-title {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-weight: 600;
+}
+
+/* ===============================
+   ✅ Our Track (Balanced Height & Aspect Ratio)
+=============================== */
+.scroll-container {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  margin-left: 16%;
+  padding: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroll-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 3px;
+}
+
+/* 🎯 Adjusted Card Size */
+.custom-card {
+  flex: 0 0 auto;
+  width: 260px;               /* slightly narrower */
+  height: 190px;              /* ✅ reduced from 260px → 190px */
+  scroll-snap-align: start;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  background-color: #fff;
+  position: relative;
+}
+
+.custom-card:hover {
+  transform: scale(1.05);
+}
+
+/* Maintain video/image ratio */
+.media-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Overlay Title */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+}
+
+.custom-card:hover .overlay {
+  opacity: 1;
+}
+
+/* 📱 Mobile Responsive Fix */
+@media (max-width: 767px) {
+  .custom-card {
+    flex: 0 0 75%;
+    height: 150px;            /* ✅ reduced from 200px → 150px */
+  }
+
+  .overlay-title {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* ===============================
+   ✅ Premium Section
+=============================== */
+.Premium {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ background-color: #d4d687;
+  padding: 20px 60px;
+  margin-top: 60px;
+  height: 500px;
+  box-sizing: border-box;
+  flex-wrap: nowrap;
+}
+
+.premium-text {
+  width: 55%;
+  max-width: 500px;
+  margin-right: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+#Head {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+.Content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #090505;
+  text-align: justify;
+}
+
+.teach {
+  margin-top: 60px;
+  width: 50%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+/* ===============================
+   ✅ Sliding Cards (Auto-scroll)
+=============================== */
+.cards-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.cards-slider {
+  display: flex;
+  gap: 20px;
+  animation: scrollCards 20s linear infinite;
+}
+
+.custom-card1 {
+  flex: 0 0 200px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@keyframes scrollCards {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===============================
+   ✅ Mentors Section (Fixed Size & Alignment)
+=============================== */
+.Mentor {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #fffaf3;
+}
+
+.Mentor h1 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #222;
+  font-weight: 600;
+}
+
+.mentor-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 25px;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+  justify-content: center;
+}
+
+.mentor-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.mentor-scroll::-webkit-scrollbar-thumb {
+  background: #d4d687;
+  border-radius: 3px;
+}
+
+.mentor-card {
+  min-width: 200px; /* slightly bigger card */
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 14px #d4d687;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+  border: none;
+  text-align: center;
+  padding: 20px 15px;
+}
+
+.mentor-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.mentor-img {
+  width: 160px;        /* ✅ Increased size */
+  height: 160px;       /* ✅ Increased size */
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px; /* Center + spacing below */
+  border: 4px solid #f5e9c7; /* light decorative border */
+}
+
+.mentor-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* ===============================
+   ✅ Testimony Section
+=============================== */
+.testimony {
+  margin-top: 20px;
+  padding: 20px;
+background-color: #d4d687;
+  /* border-radius: 12px; */
+  overflow: hidden;
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimony-scroll {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  justify-content: center;
+  align-items: center;
+  animation: scrollLoop 30s linear infinite;
+}
+
+@keyframes scrollLoop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.testimony-card {
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.student-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 15px auto 10px;
+  display: block;
+}
+
+.review-text {
+  font-size: 14px;
+  color: #333;
+  text-align: justify;
+  padding: 0 15px 10px;
+}
+
+/* ===============================
+   ✅ Responsive Styles (Mobile)
+=============================== */
+@media (max-width: 767px) {
+  .home-content {
+    height: auto;
+    padding: 40px 15px;
+  }
+
+  /* Our Track Section */
+  .scroll-container {
+    gap: 15px;
+    padding: 10px;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+  }
+
+  .custom-card {
+    flex: 0 0 85%;
+    height: 250px;
+    scroll-snap-align: start;
+  }
+
+  .media-container {
+    height: 100%;
+  }
+
+  .overlay-title {
+    font-size: 1rem;
+    padding: 8px 12px;
+  }
+
+  /* Premium Section */
+  .Premium {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding: 20px;
+  }
+
+  .teach {
+    width: 90%;
+    height: auto;
+    margin: 0 auto 20px;
+  }
+
+  .premium-text {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  #Head {
+    font-size: 1.5rem;
+  }
+
+  .Content {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  /* Mentor Section */
+  .mentor-scroll {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-left: 10px;
+  }
+
+  .mentor-card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  /* Testimony Section */
+  .testimony {
+    padding: 10px;
+  }
+
+  .testimony-card {
+    width: 220px;
+  }
+
+  .review-text {
+    font-size: 13px;
+  }
+}

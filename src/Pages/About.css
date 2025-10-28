@@ -1,0 +1,51 @@
+.About {
+    background-color: #d4d687;
+    padding-top: 20px;
+    height: auto;
+}
+
+.logolayer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f6f6ea;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    margin: 50px auto;
+}
+
+.logo1 {
+    display: block;
+    height: 90%;
+    width: 90%;
+    border-radius: 50%;
+}
+
+.Para {
+    background-color: #f6f6ea;
+    height: auto;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+    align-items: center;
+    padding: 20px 0;
+    border-radius: 12px;
+}
+
+.point1 {
+    font-size: 18px;
+    width: 90%;
+    height: auto;
+    text-align: start;
+    color: #5F5c39;
+    font-size: medium;
+    font-weight: 500;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.point2 {
+    color: #5F5c39;
+}
